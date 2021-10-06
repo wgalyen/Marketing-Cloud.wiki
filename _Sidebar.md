@@ -1,4 +1,4 @@
-# My menu
+# Salesforce Marketing Cloud Documentation
 * [Home][home]
 * [Tip & Tricks][tipsntricks]
 * [How Tos][howto]
